@@ -1,0 +1,310 @@
+{
+  "csv_sha256": "32b542a497c39389735710fb4e2f43bdf444af5d9bacde6289801d201b6bebd3",
+  "notebook_sha256": "a378149807cf9ec6fdc9b1b22cb9f5614b01f57b5f45c05751933e4d52335211",
+  "seed": 42,
+  "folds": 5,
+  "train": 4005,
+  "test": 993,
+  "train_groups": 3264,
+  "test_groups": 817,
+  "models": {
+    "s0_m0": {
+      "scenario": "Kebiasaan digital",
+      "model": "Baseline median",
+      "features": [
+        "Age",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks"
+      ],
+      "sha256": "263ae688ba5ae01367de60f347b8a32cf33451164e3663382ff72d06b8a4f45e",
+      "parameters": {
+        "constant": null,
+        "quantile": null,
+        "strategy": "median"
+      }
+    },
+    "s0_m1": {
+      "scenario": "Kebiasaan digital",
+      "model": "Ridge",
+      "features": [
+        "Age",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks"
+      ],
+      "sha256": "3b25c06a27dca93dc21d259faf6e34bf918257e5cadcace904a625e3a5d4f2b1",
+      "parameters": {
+        "alpha": 2.0,
+        "copy_X": true,
+        "fit_intercept": true,
+        "max_iter": null,
+        "positive": false,
+        "random_state": null,
+        "solver": "auto",
+        "tol": 0.0001
+      }
+    },
+    "s0_m2": {
+      "scenario": "Kebiasaan digital",
+      "model": "Random Forest",
+      "features": [
+        "Age",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks"
+      ],
+      "sha256": "af3a90fdb3087b193d65ccff8a56b9e494dca345c0e5b70d38c5e7c867032c8e",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 6,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 80,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "s0_m3": {
+      "scenario": "Kebiasaan digital",
+      "model": "Gradient Boosting",
+      "features": [
+        "Age",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks"
+      ],
+      "sha256": "0cca93a9f8b3ef53f59d22a07200ba492145305e7bf7877d9e4d8f390163d7c3",
+      "parameters": {
+        "alpha": 0.9,
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.07,
+        "loss": "squared_error",
+        "max_depth": 2,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 110,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "s0_m4": {
+      "scenario": "Kebiasaan digital",
+      "model": "SVR",
+      "features": [
+        "Age",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks"
+      ],
+      "sha256": "554d6b552c27976af153da1fea822fe0f923195a701a62cc54cdda03e87b5bc8",
+      "parameters": {
+        "C": 1.0,
+        "cache_size": 200,
+        "coef0": 0.0,
+        "degree": 3,
+        "epsilon": 0.1,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      }
+    },
+    "s1_m0": {
+      "scenario": "Digital + aktivitas harian",
+      "model": "Baseline median",
+      "features": [
+        "Age",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks",
+        "Study_Hours",
+        "Physical_Activity_Hours",
+        "Sleep_Hours_Per_Night"
+      ],
+      "sha256": "55750109d906c4532dc14870d1849dd4ca3e9f6c2ff6445b3991a95c5fdc265d",
+      "parameters": {
+        "constant": null,
+        "quantile": null,
+        "strategy": "median"
+      }
+    },
+    "s1_m1": {
+      "scenario": "Digital + aktivitas harian",
+      "model": "Ridge",
+      "features": [
+        "Age",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks",
+        "Study_Hours",
+        "Physical_Activity_Hours",
+        "Sleep_Hours_Per_Night"
+      ],
+      "sha256": "3ae0146361fbe3320c5b737879919ad120eeeeb3e037a9a9c27fc21804adcf05",
+      "parameters": {
+        "alpha": 2.0,
+        "copy_X": true,
+        "fit_intercept": true,
+        "max_iter": null,
+        "positive": false,
+        "random_state": null,
+        "solver": "auto",
+        "tol": 0.0001
+      }
+    },
+    "s1_m2": {
+      "scenario": "Digital + aktivitas harian",
+      "model": "Random Forest",
+      "features": [
+        "Age",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks",
+        "Study_Hours",
+        "Physical_Activity_Hours",
+        "Sleep_Hours_Per_Night"
+      ],
+      "sha256": "8a1ab3b35cbb646ba4f765fa3678a24a061afb224ff7a19f3902c9745484e995",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 6,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 80,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "s1_m3": {
+      "scenario": "Digital + aktivitas harian",
+      "model": "Gradient Boosting",
+      "features": [
+        "Age",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks",
+        "Study_Hours",
+        "Physical_Activity_Hours",
+        "Sleep_Hours_Per_Night"
+      ],
+      "sha256": "1d31ff9fa6653045b4a6d8fac849cdae6dfbb083b25a9e76f05c5b3bb23e1794",
+      "parameters": {
+        "alpha": 0.9,
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.07,
+        "loss": "squared_error",
+        "max_depth": 2,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 110,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "s1_m4": {
+      "scenario": "Digital + aktivitas harian",
+      "model": "SVR",
+      "features": [
+        "Age",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks",
+        "Study_Hours",
+        "Physical_Activity_Hours",
+        "Sleep_Hours_Per_Night"
+      ],
+      "sha256": "89f35bef2f240d5efee2101fcacb02a58969d3fe0bf93220cf422838e063f5a6",
+      "parameters": {
+        "C": 1.0,
+        "cache_size": 200,
+        "coef0": 0.0,
+        "degree": 3,
+        "epsilon": 0.1,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      }
+    }
+  },
+  "selected": {
+    "Kebiasaan digital": "Random Forest",
+    "Digital + aktivitas harian": "Random Forest"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "pandas": "2.3.3",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  }
+}
