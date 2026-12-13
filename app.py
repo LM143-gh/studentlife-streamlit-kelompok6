@@ -263,8 +263,11 @@ def errors():
     imp_fig=px.bar(plot_view,x="Kenaikan MAE rata-rata (poin)",y="Fitur",orientation="h",error_x="SD antarpermutasi (poin)",title="Kenaikan MAE setelah fitur diacak")
     chart(imp_fig,"daily_feature_importance")
     table(importance_view.round(4))
-    st.caption("Ablation melatih ulang model setelah satu fitur dihapus. Penghapusan durasi tidur menaikkan MAE uji 0,0552 poin; tanpa aktivitas fisik MAE uji turun 0,0050 poin. Ranking berlaku pada model dan holdout ini, bukan bukti sebab-akibat.")
+    st.caption("Ablation tuned: tanpa tidur, MAE uji naik 0,0566 poin; tanpa belajar naik 0,0051; tanpa aktivitas fisik MAE uji turun 0,0036 poin. Ranking berlaku pada model dan holdout ini, bukan bukti sebab-akibat.")
     table(ablation.rename(columns={"Condition":"Kondisi","MAE_CV":"MAE CV","MAE_test":"MAE uji","Delta_MAE_test_vs_full":"Delta MAE uji vs lengkap"}).round(4))
+    st.subheader("Hasil grid search Random Forest")
+    table(tuning.round(4))
+    st.caption("Tuning memakai GroupKFold lima fold pada data latih saja; holdout dipakai sekali untuk evaluasi akhir.")
     st.subheader("Uji sensitivitas Ridge terhadap level stres")
     table(proxy.round(4))
     st.caption("MAE latih lebih rendah daripada CV dapat menandai optimisme latih. Kinerja uji mengukur generalisasi internal pada CSV ini.")
@@ -297,7 +300,7 @@ def about():
 page=st.sidebar.radio("Navigasi",PAGES)
 st.sidebar.caption("Kelompok 6 · IS389 dan IS388")
 try:
-    raw,clean,meta,scores,pred,proxy,band,profile,importance,ablation=sources()
+    raw,clean,meta,scores,pred,proxy,band,profile,importance,ablation,tuning=sources()
 except (OSError,ValueError,KeyError):
     logging.exception("StudentLife assets could not be loaded")
     st.error("Data atau artefak belum siap. Jalankan build_artifacts.py dari folder proyek.")

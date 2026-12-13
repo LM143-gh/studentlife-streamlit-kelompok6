@@ -58,7 +58,8 @@ def load_results():
             pd.read_csv(ART/"stress_sensitivity.csv"),pd.read_csv(ART/"error_by_score_band.csv"),
             json.loads((ART/"audit_summary.json").read_text(encoding="utf-8")),
             pd.read_csv(ART/"daily_feature_importance.csv"),
-            pd.read_csv(ART/"daily_feature_ablation.csv"))
+            pd.read_csv(ART/"daily_feature_ablation.csv"),
+            pd.read_csv(ART/"rf_tuning_summary.csv"))
 
 
 def load_pipeline(key, fingerprint):

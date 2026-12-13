@@ -1,0 +1,2 @@
+Model,Features,Search_method,Candidates,Best_params,MAE_CV,SD_CV,MAE_test,RMSE_test,R2_test,Fixed_RF_MAE_test,MAE_improvement_pct,Train_rows,Holdout_rows
+Random Forest tuned,Digital + aktivitas harian (9 fitur),GridSearchCV + GroupKFold 5-fold,8,n_estimators=120; max_depth=None; min_samples_leaf=3,0.41505462307983515,0.015,0.4044726561401782,0.5248,0.8288,0.43426826872245355,6.9,4005,993
