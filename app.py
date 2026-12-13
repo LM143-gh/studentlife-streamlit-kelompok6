@@ -256,7 +256,7 @@ def errors():
     table(section.groupby("Rentang",sort=False).agg(Catatan=("actual","size"),
                       Galat_bertanda=("residual","mean"),MAE=("absolute_error","mean")).sort_index().round(4).reset_index())
     st.subheader("Kontribusi prediktif fitur aktivitas harian")
-    st.caption("Permutation importance pada holdout Random Forest sembilan fitur: kenaikan MAE setelah fitur diacak sebanyak 50 kali. Ini mengukur ketergantungan model pada fitur, bukan efek kausal.")
+    st.caption("Permutation importance pada Random Forest tuned (120 pohon, min_samples_leaf=3) di 993 catatan holdout: kenaikan MAE setelah fitur diacak 50 kali. Ini mengukur ketergantungan model pada fitur, bukan efek kausal.")
     importance_view=importance.rename(columns={"Feature":"Fitur","Importance_MAE_Increase":"Kenaikan MAE rata-rata (poin)","Permutation_SD":"SD antarpermutasi (poin)"})
     plot_view=importance_view.sort_values("Kenaikan MAE rata-rata (poin)")
     plot_view=plot_view.assign(Fitur=plot_view["Fitur"].replace({"Sleep_Hours_Per_Night":"Durasi tidur","Study_Hours":"Durasi belajar","Physical_Activity_Hours":"Aktivitas fisik"}))
