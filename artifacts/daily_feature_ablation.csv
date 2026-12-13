@@ -1,0 +1,5 @@
+Condition,MAE_CV,MAE_test,Delta_MAE_test_vs_full
+Full model,0.438784,0.434268,0.0
+Without Study_Hours,0.438718,0.43541,0.001141
+Without Physical_Activity_Hours,0.439285,0.429312,-0.004956
+Without Sleep_Hours_Per_Night,0.485492,0.489442,0.055174

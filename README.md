@@ -1,6 +1,6 @@
 # StudentLife Lab — Streamlit
 
-Aplikasi eksplorasi data dan prediksi `Mental_Health_Score` dari kebiasaan digital dan aktivitas harian. Repository ini berisi berkas yang diperlukan untuk menjalankan aplikasi Streamlit.
+Aplikasi eksplorasi data dan prediksi `Mental_Health_Score` dari kebiasaan digital dan aktivitas harian. Halaman evaluasi juga menampilkan permutation importance dan ablation untuk membandingkan kontribusi prediktif tidur, belajar, dan aktivitas fisik. Repository ini berisi berkas yang diperlukan untuk menjalankan aplikasi Streamlit.
 
 ## Jalankan lokal
 

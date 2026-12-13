@@ -56,7 +56,9 @@ def load_results():
         raise ValueError("Notebook provenance differs from the provided source.")
     return (metadata,pd.read_csv(ART/"evaluation_metrics.csv"),pd.read_csv(ART/"holdout_predictions.csv"),
             pd.read_csv(ART/"stress_sensitivity.csv"),pd.read_csv(ART/"error_by_score_band.csv"),
-            json.loads((ART/"audit_summary.json").read_text(encoding="utf-8")))
+            json.loads((ART/"audit_summary.json").read_text(encoding="utf-8")),
+            pd.read_csv(ART/"daily_feature_importance.csv"),
+            pd.read_csv(ART/"daily_feature_ablation.csv"))
 
 
 def load_pipeline(key, fingerprint):
